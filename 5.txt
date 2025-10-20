@@ -1,0 +1,6 @@
+https://www.huaxia.cyou/api/v1/client/subscribe?token=5ae350655aa413899cf2a2c5ea6c586b
+https://www.huaxia.cyou/api/v1/client/subscribe?token=c5efd23013496aeb26d977eee1698d82
+https://www.huaxia.cyou/api/v1/client/subscribe?token=5ae350655aa413899cf2a2c5ea6c586b
+https://www.huaxia.cyou/api/v1/client/subscribe?token=c5efd23013496aeb26d977eee1698d82
+https://www.huaxia.cyou/api/v1/client/subscribe?token=fd9aedd6be4185d6fcf8fba73fe2e015
+https://shb.tyreo.cn/api/v1/client/subscribe?token=2725f559ba19d62dc3154cbaece125e9
